@@ -12,7 +12,7 @@
 
 ## 학습 정리 (TIL)
 
-- [SQL](til/logical_data_modeling.md)
+- [logical_data_modeling](til/logical_data_modeling.md)
 
 ## 미션 정리 (Missions)
 - [1주차 미션 0 (W1M0)](missions/w1m0(12.28).md)
