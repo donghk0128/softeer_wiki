@@ -1,3 +1,7 @@
+# W1M0 — SQLite 기본 SQL 실습
+
+실습 노트북: [practice1-1.ipynb](practice1-1.ipynb). 노트북의 `northwind.db`는 같은 폴더에 있다.
+
 ## 미션 개요
 
 - 2인 팀으로 로컬 PC에서 SQLite를 사용해 기본 SQL을 복습하는 튜토리얼이었다.

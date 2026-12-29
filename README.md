@@ -15,5 +15,6 @@
 - [logical_data_modeling](til/logical_data_modeling.md)
 
 ## 미션 정리 (Missions)
-- [1주차 미션 0 (W1M0)](missions/w1m0(12.28).md)
-- [1주차 미션 1 (W1M1)](missions/w1m1.md)
+
+- [W1M0 — SQLite 기본 조회](missions/W1M0/README.md)
+- [W1M2 — Ubuntu VM의 MySQL과 CRUD](missions/W1M2/README.md)
