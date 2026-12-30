@@ -9,6 +9,8 @@
 ## 회고 (Retrospective)
 
 - [2026-12-28](retrospective/2026-12-28.md)
+- [2026-12-29](retrospective/2026-12-29.md)
+- [2026-12-30](retrospective/2026-12-30.md)
 
 ## 학습 정리 (TIL)
 
