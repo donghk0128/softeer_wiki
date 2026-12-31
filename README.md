@@ -22,3 +22,4 @@
 - [W1M0 — SQLite 기본 조회](missions/W1M0/README.md)
 - [W1M1 — 공유 자전거 서비스 논리 모델링](missions/W1M1/)
 - [W1M2 — Ubuntu VM의 MySQL과 CRUD](missions/W1M2/README.md)
+- [W1M3 — SQL로 비즈니스 데이터 탐색 및 검증](missions/W1M3/README.md)
