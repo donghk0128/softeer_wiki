@@ -11,6 +11,7 @@
 - [2026-12-28](retrospective/2026-12-28.md)
 - [2026-12-29](retrospective/2026-12-29.md)
 - [2026-12-30](retrospective/2026-12-30.md)
+- [2026-12-31](retrospective/2026-12-31.md)
 
 ## 학습 정리 (TIL)
 
@@ -19,4 +20,5 @@
 ## 미션 정리 (Missions)
 
 - [W1M0 — SQLite 기본 조회](missions/W1M0/README.md)
+- [W1M1 — 공유 자전거 서비스 논리 모델링](missions/W1M1/)
 - [W1M2 — Ubuntu VM의 MySQL과 CRUD](missions/W1M2/README.md)
